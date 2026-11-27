@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg-primary: #070a12;
+  --color-bg-secondary: #0d1320;
+  --color-bg-card: #111b2b;
+  --color-accent-blue: #168bff;
+  --color-accent-cyan: #00d9ff;
+  --color-accent-violet: #865bff;
+  --color-text-primary: #f5f7ff;
+  --color-text-secondary: #8996aa;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #070a12;
+    color: #f5f7ff;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Futuristic glassmorphic surfaces */
+.glass-panel {
+  background: rgba(13, 19, 32, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 40px -16px rgba(0, 0, 0, 0.75);
+}
+
+.glass-card {
+  background: rgba(17, 27, 43, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 24px -6px rgba(0, 217, 255, 0.35);
+}
+
+.glow-blue {
+  box-shadow: 0 0 28px -6px rgba(22, 139, 255, 0.4);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(7, 10, 18, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(137, 150, 170, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 255, 0.45);
+}
+
+/* Range slider styling */
+input[type="range"].gf-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(137, 150, 170, 0.22);
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].gf-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #00d9ff;
+  border: 2px solid #070a12;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.7);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].gf-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}

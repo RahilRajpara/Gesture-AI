@@ -1,0 +1,104 @@
+{
+  "available": true,
+  "modelType": "PyTorch StaticGestureMLP (83-dim landmarks/kinematics)",
+  "trainedAt": "2026-11-26 12:49:17 UTC",
+  "datasetSamples": 1760,
+  "numClasses": 8,
+  "classes": [
+    "OPEN_PALM",
+    "FIST",
+    "PEACE",
+    "POINTING",
+    "THUMBS_UP",
+    "PINCH",
+    "THREE_FINGERS",
+    "FOUR_FINGERS"
+  ],
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1Score": 1.0,
+  "confusionMatrix": [
+    [
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      33,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      33,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      33
+    ]
+  ],
+  "note": "Trained on 1760 total samples (1760 kinematic bootstrap + 0 user-recorded samples). Metrics evaluated on held-out 15% test split."
+}
